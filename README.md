@@ -29,6 +29,7 @@ Brain Tumor MRI Dataset (Masoud Nickparvar, Kaggle), CC BY 4.0, as listed on the
 
 ## Results (test set, 1600 images)
 | Model | Accuracy | Loss |
+![Confusion matrix, final model](confusion_matrix_final.png)
 |---|---|---|
 | Baseline CNN (trained with duplicates) | 0.8825 | 1.7902 |
 | Final CNN (deduplicated, augmentation + dropout) | 0.8869 | 0.9106 |

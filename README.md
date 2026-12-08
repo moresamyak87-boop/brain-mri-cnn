@@ -8,9 +8,8 @@ A small CNN trained to classify 2D brain MRI slices into four classes
 including how data leakage inflates results.
 
 ## Dataset
-Brain Tumor MRI Dataset (Masoud Nickparvar, Kaggle), CC BY 4.0 as listed
-on Kaggle [verify on the dataset page]. Compiled from [credit original
-sources listed on the Kaggle page]. 5600 training files, 1600 test files
+Dataset author: Masoud Nickparvar (Kaggle).
+Brain Tumor MRI Dataset (Masoud Nickparvar, Kaggle), CC BY 4.0, as listed on the Kaggle dataset page. Compiled from several public datasets, as credited on the Kaggle dataset page: https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset 5600 training files, 1600 test files
 (400 per class in test). No patient identifiers.
 
 ## Methods
